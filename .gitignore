@@ -1,0 +1,58 @@
+# C++ objects and libs
+*.slo
+*.lo
+*.o
+*.obj
+*.suo
+*.tlog
+*.ilk
+*.meta
+*.pch
+*.exp
+
+# Qt build directories and files
+Makefile*
+*.pro.user
+*.pro.user.*
+build-*/
+release/
+debug/
+*.moc
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.qmlc
+*.jsc
+*.qch
+*.qhc
+
+# Executables
+*.exe
+*.out
+*.app
+*.app/
+*.i*86
+*.x86_64
+*.hex
+*.bin
+
+# Temporary and backup files
+*~
+*.bak
+*.tmp
+*.swp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Workspace directories specific to project structure
+build/
